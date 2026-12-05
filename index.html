@@ -365,7 +365,7 @@
     .ticker-window:hover .ticker-list{animation-play-state:paused;}
     @keyframes scroll-up{
       0%  {transform:translateY(0);}
-      100%{transform:translateY(-9rem);}
+      100%{transform:translateY(-10.8rem);}
     }
   </style>
 </head>
@@ -395,7 +395,6 @@
   <nav>
     <div class="wrap">
       <a href="#about">About</a>
-      <a href="#projects">On-going Projects</a>
       <a href="#experience">Industry Experience</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
@@ -410,11 +409,13 @@
       <h3>Latest</h3>
       <div class="ticker-window">
         <ul class="ticker-list">
+          <li><img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" alt="NVIDIA" />Incoming SSE, <strong>NVIDIA</strong> ML Infrastructure (Alpamayo), May 2027.</li>
           <li><img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" alt="NVIDIA" /><strong>NVIDIA</strong> internship — SSE for ML Infra, details below</li>
           <li><span class="ticker-badge">MILCOM</span>GrayTrack accepted at <strong>MILCOM '26</strong></li>
           <li><span class="ticker-badge">arXiv</span><strong>FMplex</strong> on arXiv, under submission at ASPLOS '27</li>
           <li><img src="https://2026.ieee-icra.org/wp-content/uploads/sites/2/2025/05/ICRA-VIE26-logo.png" alt="ICRA" class="icra-logo" /><strong>CADET</strong> presented at ICRA 2026 in Vienna</li>
           <li><span class="ticker-badge">arXiv</span><strong>HoliBench</strong> and <strong>CREST</strong> now on arXiv</li>
+          <li><img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" alt="NVIDIA" />Incoming SSE, <strong>NVIDIA</strong> ML Infrastructure (Alpamayo), May 2027.</li>
           <li><img src="https://www.google.com/s2/favicons?domain=nvidia.com&sz=64" alt="NVIDIA" /><strong>NVIDIA</strong> internship — SSE for ML Infra, details below</li>
           <li><span class="ticker-badge">MILCOM</span>GrayTrack accepted at <strong>MILCOM '26</strong></li>
           <li><span class="ticker-badge">arXiv</span><strong>FMplex</strong> on arXiv, under submission at ASPLOS '27</li>
@@ -429,26 +430,11 @@
       <h2>About / Research Vision</h2>
       <p>I'm a PhD candidate in ECE at UCLA, advised by <a href="https://www.ee.ucla.edu/mani-srivastava/" target="_blank" rel="noopener"><strong>Prof. Mani Srivastava</strong></a>. My research focuses on systems and infrastructure for deploying and operating machine learning and foundation models across heterogeneous and distributed computing environments, with applications in autonomous and cyber-physical systems. I build systems that use application requirements, together with workload and resource constraints, to guide how models are placed, served, and orchestrated. My work spans three thrusts:</p>
       <ul>
-        <li><strong>Foundation-model serving and production ML infrastructure.</strong> FMplex <a href="#pub-fmplex">[1]</a> brings virtualization to model serving, allowing customized tasks to share a foundation model while maintaining their own extensions and isolation. FMTK <a href="#pub-fmtk">[7]</a> makes foundation-model pipelines composable from reusable components. At NVIDIA, I built APOLLO, an agentic system for finding and validating optimizations in the pipeline behind <a href="https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/" target="_blank" rel="noopener">Alpamayo</a>, NVIDIA's autonomous-driving foundation model. It is now used across the team and broader organization.</li>
-        <li><strong>Task-aware placement and orchestration.</strong> My work on splitting perception and control pipelines across device, edge, and cloud shows that deployment decisions should follow task objectives and system conditions <a href="#pub-hotmobile">[9]</a><a href="#pub-milcom23">[10]</a>, and that cloud execution can outperform local inference even for real-time control <a href="#pub-icccn">[8]</a>. I am currently extending this direction to stateful foundation-model pipelines that adapt at runtime.</li>
-        <li><strong>Extensible evaluation and deployment infrastructure.</strong> CADET <a href="#pub-cadet">[5]</a> integrates driving simulation, network emulation, and heterogeneous hardware to evaluate deployment decisions against application-level outcomes. HoliBench <a href="#pub-holibench">[4]</a> and CREST <a href="#pub-crest">[3]</a> apply the same extensible approach to cross-platform foundation-model characterization and hardware-in-the-loop model design, allowing new devices, models, and backends to plug into a common workflow.</li>
+        <li><strong>Foundation-model serving and production ML infrastructure.</strong> COVEX <a href="#pub-covex">[1]</a> jointly schedules cloud-query admission and per-device evidence management to improve timely cloud assistance in mobile cyber-physical systems. FMplex <a href="#pub-fmplex">[2]</a> brings virtualization to model serving, allowing customized tasks to share a foundation model while maintaining their own extensions and isolation. FMTK <a href="#pub-fmtk">[8]</a> makes foundation-model pipelines composable from reusable components. At NVIDIA, I built APOLLO, an agentic system for finding and validating optimizations in the pipeline behind <a href="https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/" target="_blank" rel="noopener">Alpamayo</a>, NVIDIA's autonomous-driving foundation model. It is now used across the team and broader organization.</li>
+        <li><strong>Task-aware placement and orchestration.</strong> My work on splitting perception and control pipelines across device, edge, and cloud shows that deployment decisions should follow task objectives and system conditions <a href="#pub-hotmobile">[10]</a><a href="#pub-milcom23">[11]</a>, and that cloud execution can outperform local inference even for real-time control <a href="#pub-icccn">[9]</a>. I am currently extending this direction to stateful foundation-model pipelines that adapt at runtime.</li>
+        <li><strong>Extensible evaluation and deployment infrastructure.</strong> CADET <a href="#pub-cadet">[6]</a> integrates driving simulation, network emulation, and heterogeneous hardware to evaluate deployment decisions against application-level outcomes. HoliBench <a href="#pub-holibench">[5]</a> and CREST <a href="#pub-crest">[4]</a> apply the same extensible approach to cross-platform foundation-model characterization and hardware-in-the-loop model design, allowing new devices, models, and backends to plug into a common workflow.</li>
       </ul>
-      <p>Before my PhD, I spent about three years at Amazon building <a href="https://www.amazon.com/Amazon-Sidewalk/b?ie=UTF8&node=21328123011" target="_blank" rel="noopener">Amazon Sidewalk</a>, a low-power IoT network now running on millions of devices, and worked on automotive wireless systems at Bosch Research and Carnegie Mellon University. <strong style="color:#4f46e5;">I expect to graduate in March 2027 and am looking for ML infrastructure and research engineering roles.</strong></p>
-    </section>
-
-    <!-- On-going Projects -->
-    <section id="projects">
-      <h2>On-going Projects</h2>
-      <div class="grid">
-        <div class="card">
-          <strong>FM Orchestration</strong>
-          <p class="small">Temporal state encoders coupled with MPC or an RL policy as the planning layer, for closed-loop orchestration of foundation model pipelines across device-edge-cloud continua</p>
-        </div>
-        <div class="card">
-          <strong>Real-Time CPS Application Taxonomy for FM Deployment</strong>
-          <p class="small">A unified deployment characterization across the perception-control-action spectrum of real-time CPS applications, including passive perception, open-loop response, and closed-loop control, with empirical evaluation on the CADET testbed and network sensitivity analysis identifying where deployment recommendations shift between device, edge, and cloud</p>
-        </div>
-      </div>
+      <p>Before my PhD, I spent about three years at Amazon building <a href="https://www.amazon.com/Amazon-Sidewalk/b?ie=UTF8&node=21328123011" target="_blank" rel="noopener">Amazon Sidewalk</a>, a low-power IoT network now running on millions of devices, and worked on automotive wireless systems at Bosch Research and Carnegie Mellon University. <strong style="color:#4f46e5;">I expect to graduate in March 2027 and will join NVIDIA in May 2027 as a Systems Software Engineer on the ML Infrastructure team working on Alpamayo.</strong></p>
     </section>
 
     <!-- Industry Experience -->
@@ -593,10 +579,22 @@
     <section id="publications">
       <h2>Selected Publications</h2>
 
+      <article class="pub" id="pub-covex" data-categories="under-review">
+        <img src="assets/pubs/fmaas.png" alt="COVEX thumbnail" />
+        <div class="pub-content">
+          <h3 data-number="1">COVEX: Stateful Distributed Vision-Language Inference for Mobile CPS Applications</h3>
+          <div class="authors"><strong>P. Sharma</strong>, K. Yang, M. B. Srivastava</div>
+          <div class="meta">ACM International Conference on Mobile Systems, Applications, and Services (MobiSys '27)<span class="status">Under review</span></div>
+          <div class="actions">
+            <a class="chip chip-accent" href="https://nesl.github.io/covex-web/" target="_blank" rel="noopener">Website</a>
+          </div>
+        </div>
+      </article>
+
       <article class="pub" id="pub-fmplex" data-categories="under-review">
         <img src="assets/pubs/fmaas.png" alt="FMplex thumbnail" />
         <div class="pub-content">
-          <h3 data-number="1">FMplex: Model Virtualization for Serving Extensible Foundation Models</h3>
+          <h3 data-number="2">FMplex: Model Virtualization for Serving Extensible Foundation Models</h3>
           <div class="authors">H. Shastri, <strong>P. Sharma</strong>, W. A. Hanafy, D. Irwin, M. B. Srivastava, P. Shenoy</div>
           <div class="meta">ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS '27)<span class="status">Under submission</span></div>
           <div class="actions">
@@ -608,7 +606,7 @@
       <article class="pub" id="pub-graytrack">
         <img src="assets/pubs/fmaas.png" alt="GrayTrack thumbnail" />
         <div class="pub-content">
-          <h3 data-number="2">Beyond Direct Sensing: Harnessing Indirect Observations from Third-Party Sensors in Vehicle Tracking</h3>
+          <h3 data-number="3">Beyond Direct Sensing: Harnessing Indirect Observations from Third-Party Sensors in Vehicle Tracking</h3>
           <div class="authors">G. Dong*, V. Eyunni*, <strong>P. Sharma</strong>, K. Yang, M. B. Srivastava</div>
           <div class="meta">* Equal contribution</div>
           <div class="meta">IEEE Military Communications Conference (MILCOM '26)</div>
@@ -622,7 +620,7 @@
       <article class="pub" id="pub-crest" data-categories="under-review">
         <img src="assets/pubs/fmaas.png" alt="CREST thumbnail" />
         <div class="pub-content">
-          <h3 data-number="3">CREST: Deployment-Realistic Hardware-in-the-Loop NAS for Embedded Sensing Systems</h3>
+          <h3 data-number="4">CREST: Deployment-Realistic Hardware-in-the-Loop NAS for Embedded Sensing Systems</h3>
           <div class="authors">J. Q. Zales, <strong>P. Sharma</strong>, M. B. Srivastava</div>
           <div class="meta">arXiv preprint</div>
           <div class="actions">
@@ -636,7 +634,7 @@
       <article class="pub" id="pub-holibench" data-categories="under-review">
         <img src="assets/pubs/fmaas.png" alt="HoliBench thumbnail" />
         <div class="pub-content">
-          <h3 data-number="4">HoliBench: A Cross-Platform Benchmarking and Deployment Toolkit for Foundation Models in CPS-IoT Applications</h3>
+          <h3 data-number="5">HoliBench: A Cross-Platform Benchmarking and Deployment Toolkit for Foundation Models in CPS-IoT Applications</h3>
           <div class="authors">I. Chakrabarti*, Z. Xiong*, <strong>P. Sharma</strong>, M. B. Srivastava</div>
           <div class="meta">* Equal contribution</div>
           <div class="meta">arXiv preprint</div>
@@ -650,7 +648,7 @@
       <article class="pub" id="pub-cadet">
         <img src="assets/pubs/cadet.png" alt="CADET thumbnail" />
         <div class="pub-content">
-          <h3 data-number="5">CADET: Enabling Cooperative Autonomy via Distributed Experimentation Toolkit</h3>
+          <h3 data-number="6">CADET: Enabling Cooperative Autonomy via Distributed Experimentation Toolkit</h3>
           <div class="authors"><strong>P. Sharma</strong>, B. Wang, M. B. Srivastava</div>
           <div class="meta">2026 IEEE International Conference on Robotics &amp; Automation (ICRA '26)</div>
           <div class="actions">
@@ -663,7 +661,7 @@
       <article class="pub" id="pub-trustbench">
         <img src="assets/pubs/fmaas.png" alt="TrustBench thumbnail" />
         <div class="pub-content">
-          <h3 data-number="6">TrustBench: Bridging Generalizable Metrics and Domain-Specific Evaluation for Trust in LLMs</h3>
+          <h3 data-number="7">TrustBench: Bridging Generalizable Metrics and Domain-Specific Evaluation for Trust in LLMs</h3>
           <div class="authors">T. Sharma, V. Sharma, <strong>P. Sharma</strong></div>
           <div class="meta">The 40th Annual AAAI Conference on Artificial Intelligence (AAAI '26)</div>
           <div class="actions">
@@ -675,7 +673,7 @@
       <article class="pub" id="pub-fmtk">
         <img src="assets/pubs/fmtk.png" alt="FMTK thumbnail" />
         <div class="pub-content">
-          <h3 data-number="7">FMTK: A Modular Toolkit for Composable Time Series Foundation Model Pipelines</h3>
+          <h3 data-number="8">FMTK: A Modular Toolkit for Composable Time Series Foundation Model Pipelines</h3>
           <div class="authors">H. H. Shastri, <strong>P. Sharma</strong>, P. Shenoy, M. B. Srivastava</div>
           <div class="meta">The 39th Annual Conference on Neural Information Processing Systems (NeurIPS '25)</div>
           <div class="actions">
@@ -687,7 +685,7 @@
       <article class="pub" id="pub-icccn">
         <img src="assets/pubs/icccn.png" alt="Cloud Is Closer thumbnail" />
         <div class="pub-content">
-          <h3 data-number="8">Cloud Is Closer Than It Appears: Revisiting the Tradeoffs of Distributed Real-Time Inference</h3>
+          <h3 data-number="9">Cloud Is Closer Than It Appears: Revisiting the Tradeoffs of Distributed Real-Time Inference</h3>
           <div class="authors"><strong>P. Sharma</strong>, H. Qiu, M. B. Srivastava</div>
           <div class="meta">2025 34th International Conference on Computer Communications and Networks <strong>(ICCCN '25)</strong></div>
           <div class="actions">
@@ -700,7 +698,7 @@
       <article class="pub" id="pub-hotmobile" data-categories="workshop">
         <img src="assets/pubs/hotmobile.png" alt="HotMobile thumbnail" />
         <div class="pub-content">
-          <h3 data-number="9">Towards a Performance-Driven Device-Edge-Cloud Relationship</h3>
+          <h3 data-number="10">Towards a Performance-Driven Device-Edge-Cloud Relationship</h3>
           <div class="authors"><strong>P. Sharma</strong>, B. Wang, X. Ouyang, R. Nanayakkara, B. Balaji, P. Tabuada, M. B. Srivastava</div>
           <div class="meta">Proceedings of the 26th International Workshop on Mobile Computing Systems and Applications <strong>(HotMobile '25)</strong> 2025</div>
           <div class="actions">
@@ -712,7 +710,7 @@
       <article class="pub" id="pub-milcom23">
         <img src="assets/pubs/milcom.png" alt="MILCOM thumbnail" />
         <div class="pub-content">
-          <h3 data-number="10">Impact of Delays and Computation Placement on Sense-Act Application Performance in IoT</h3>
+          <h3 data-number="11">Impact of Delays and Computation Placement on Sense-Act Application Performance in IoT</h3>
           <div class="authors"><strong>P. Sharma</strong>, M. B. Srivastava</div>
           <div class="meta">2023 IEEE Military Communications Conference <strong>(MILCOM '23)</strong></div>
           <div class="actions">
@@ -725,7 +723,7 @@
       <article class="pub" data-categories="journal">
         <img src="assets/pubs/jsac.png" alt="JSAC thumbnail" />
         <div class="pub-content">
-          <h3 data-number="11">Procuring Spontaneous Session-Level Resource Guarantees for Real-Time Applications: An Auction Approach</h3>
+          <h3 data-number="12">Procuring Spontaneous Session-Level Resource Guarantees for Real-Time Applications: An Auction Approach</h3>
           <div class="authors">M. Harishankar, S. Pilaka*, <strong>P. Sharma*</strong>, N. Srinivasan, C. Joe-Wong, P. Tague</div>
           <div class="meta">* Equal contribution</div>
           <div class="meta">IEEE Journal on Selected Areas in Communications 2019 <strong>(JSAC '19)</strong></div>
@@ -753,8 +751,12 @@
 
       <h3 style="margin:16px 0 8px;font-size:18px;color:var(--fg)">Academic Service</h3>
       <ul>
+        <li>IJCAI 2027, Main Track</li>
+        <li>SenSys 2027, Artifact Evaluation</li>
+        <li>IEEE SysCon 2027</li>
+        <li>AAAI 2027, AgenticSE Workshop</li>
         <li>ACM Web Conference (WWW) 2027</li>
-        <li>ACM SIGPLAN PPoPP 2027</li>
+        <li>Reviewer, ACM SIGPLAN PPoPP 2027 Artifact Evaluation</li>
         <li>AAAI 2027, SAFE Workshop</li>
         <li>AAAI 2027, Agentic Laboratories Workshop</li>
         <li>WACV 2027, HOUR Workshop</li>
